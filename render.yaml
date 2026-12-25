@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: city-chaos-steel-city
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: city_chaos
